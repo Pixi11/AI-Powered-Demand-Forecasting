@@ -1,18 +1,14 @@
 # AI-Powered Demand Forecasting & Inventory Optimization
 
-An end-to-end retail demand forecasting system that uses historical sales, time-series patterns, pricing signals, and calendar information to estimate future product demand.
-
-The project combines data preprocessing, feature engineering, XGBoost modeling, model evaluation, and a Streamlit interface into one complete workflow.
-
----
+An end-to-end retail demand forecasting system built using Python, XGBoost, time-series feature engineering, and Streamlit.
 
 ## 📌 Project Overview
 
-Accurately forecasting product demand can help retailers make better inventory decisions, reduce stockouts, and avoid unnecessary overstocking.
+This project predicts daily retail product demand using historical sales, pricing, calendar, event, and store information.
 
-This project builds a machine learning pipeline that predicts daily product-level demand using historical retail data.
+The goal is to improve upon a simple previous-day demand baseline and provide an interactive forecasting application.
 
-### What this project includes
+### What This Project Includes
 
 - Data cleaning and preprocessing
 - Integration of multiple retail data sources
@@ -24,7 +20,7 @@ This project builds a machine learning pipeline that predicts daily product-leve
 - XGBoost regression
 - Baseline model comparison
 - Model evaluation
-- Streamlit application
+- Interactive Streamlit application
 
 ---
 
@@ -50,29 +46,7 @@ The objective of this project is to build a machine learning model that uses his
 
 The project follows this workflow:
 
-Raw Retail Data  
-↓  
-Data Cleaning & Integration  
-↓  
-Feature Engineering  
-↓  
-Time-Series Features  
-↓  
-Categorical Encoding  
-↓  
-Chronological Train/Test Split  
-↓  
-Baseline Model  
-↓  
-XGBoost Regression  
-↓  
-Model Evaluation  
-↓  
-Saved Model  
-↓  
-Streamlit Application  
-↓  
-Demand Forecast
+Raw Retail Data → Data Cleaning & Integration → Feature Engineering → Time-Series Features → Categorical Encoding → Chronological Train/Test Split → Baseline Model → XGBoost Regression → Model Evaluation → Saved Model → Streamlit Application → Demand Forecast
 
 ---
 
@@ -86,7 +60,7 @@ Instead, a smaller prepared dataset is included for testing the application:
 
 `data/processed/Sample_dataset.csv`
 
-This allows the project to be cloned and tested without requiring the complete original dataset.
+This allows the application to be tested without requiring the complete original dataset.
 
 ### Main Variables
 
@@ -176,7 +150,7 @@ The baseline uses the previous day's demand as the prediction.
 
 An XGBoost regression model was trained using the engineered features.
 
-Final test performance:
+### Final Test Performance
 
 | Metric | XGBoost |
 |---|---:|
@@ -190,9 +164,9 @@ Compared with the previous-day baseline:
 - **MAE improved by approximately 21%**
 - **RMSE improved by approximately 25%**
 
-This demonstrates that the engineered features and XGBoost model provide a meaningful improvement over the simple previous-day baseline.
+This demonstrates a meaningful improvement over the simple previous-day baseline.
 
-> **Note:** This is a portfolio/academic project and the model has not been validated for production inventory decisions.
+> This is a portfolio/academic project and the model has not been validated for production inventory decisions.
 
 ---
 
@@ -208,7 +182,7 @@ MAE measures the average absolute difference between actual and predicted demand
 
 ### RMSE — Root Mean Squared Error
 
-RMSE penalizes larger prediction errors more heavily than MAE.
+RMSE gives greater weight to larger prediction errors.
 
 Both metrics are reported because the dataset contains many low-demand observations as well as occasional high-demand observations.
 
@@ -227,8 +201,9 @@ The application allows users to:
 5. Select a historical date
 6. View recent sales history
 7. Generate a demand forecast
-8. View forecast results
-9. Review supporting demand statistics
+8. View predicted demand
+9. Compare actual and predicted demand
+10. Review supporting demand statistics
 
 The interface also provides visualizations of historical demand and forecast results.
 
@@ -236,7 +211,6 @@ The interface also provides visualizations of historical demand and forecast res
 
 ## 📁 Project Structure
 
-```text
 AI-Powered-Demand-Forecasting/
 │
 ├── app.py
@@ -262,7 +236,7 @@ AI-Powered-Demand-Forecasting/
     ├── predict.py
     └── preprocessing.py
 
----   
+---
 
 ## 🚀 Installation
 
