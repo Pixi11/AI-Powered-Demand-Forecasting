@@ -211,6 +211,7 @@ The interface also provides visualizations of historical demand and forecast res
 
 ## 📁 Project Structure
 
+<pre>
 AI-Powered-Demand-Forecasting/
 │
 ├── app.py
@@ -235,6 +236,7 @@ AI-Powered-Demand-Forecasting/
     ├── __init__.py
     ├── predict.py
     └── preprocessing.py
+</pre>
 
 ---
 
