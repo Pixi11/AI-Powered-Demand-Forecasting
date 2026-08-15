@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Python cache
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large/raw datasets
+data/raw/
+data/processed/merged_cleaned_sales.csv
+data/processed/sales_final.csv
+
+# Temporary files
+*.tmp
+*.log
+
+# Local testing
+test_output/
+test.py
+
+# Duplicate notebook model files
+notebooks/models/
